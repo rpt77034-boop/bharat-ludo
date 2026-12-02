@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "name": "Bharat Ludo",
+  "short_name": "Bharat Ludo",
+  "description": "प्रीमियम भारतीय क्लासिक लूडो गेम — कंप्यूटर और दोस्तों के साथ ऑफ़लाइन खेलें, उत्सव थीम, हिंदी आवाज़ और पुरस्कारों के साथ।",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "theme_color": "#5B16A8",
+  "background_color": "#190131",
+  "categories": ["games", "entertainment"],
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

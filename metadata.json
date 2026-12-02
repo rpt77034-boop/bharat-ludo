@@ -1,0 +1,8 @@
+{
+  "name": "भारत लूडो (Bharat Ludo)",
+  "description": "प्रीमियम भारतीय क्लासिक लूडो गेम — कंप्यूटर और दोस्तों के साथ खेलें, उत्सव थीम, हिंदी आवाज़ और पुरस्कारों के साथ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

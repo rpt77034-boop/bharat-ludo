@@ -1,0 +1,13 @@
+{
+  "appId": "com.bharatludo.game",
+  "appName": "Bharat Ludo",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#190131",
+    "allowMixedContent": false
+  }
+}
